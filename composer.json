@@ -1,0 +1,40 @@
+{
+    "name": "archerzdip/laravel-schedulerx",
+    "description": "Laravel extension for SchedulerX HTTP dispatch: signed endpoint, code-based handler routing and structured logging.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "schedulerx", "cron", "dispatch", "webhook"],
+    "require": {
+        "php": "^7.1.3|^8.0",
+        "illuminate/cache": "^5.4|^6.0|^7.0|^8.0|^9.0|^10.0|^11.0",
+        "illuminate/http": "^5.4|^6.0|^7.0|^8.0|^9.0|^10.0|^11.0",
+        "illuminate/routing": "^5.4|^6.0|^7.0|^8.0|^9.0|^10.0|^11.0",
+        "illuminate/support": "^5.4|^6.0|^7.0|^8.0|^9.0|^10.0|^11.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^3.4|^4.0|^5.0|^6.0|^7.0|^8.0|^9.0",
+        "phpunit/phpunit": "^7.5|^8.5|^9.5|^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Archerzdip\\Schedulerx\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Archerzdip\\Schedulerx\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Archerzdip\\Schedulerx\\SchedulerxServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
